@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 03 - Tic-Tac-Toe Web Application</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="game-card" aria-labelledby="gameTitle">
+      <div class="card-copy">
+        <h1 id="gameTitle">Tic-Tac-Toe Web Application</h1>
+        <p class="subtitle">
+          Play a classic round with a friend or switch to AI mode and try to outsmart
+          the computer.
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <label class="mode-picker" for="modeSelect">
+          <span>Game Mode</span>
+          <select id="modeSelect">
+            <option value="pvp">Player vs Player</option>
+            <option value="ai">Player vs AI</option>
+          </select>
+        </label>
+        <button class="restart-btn" id="restartBtn" type="button">Restart Game</button>
+      </div>
+
+      <div class="status-panel">
+        <p class="status-text" id="statusText">Player X's turn</p>
+        <div class="scoreboard">
+          <div class="score-box">
+            <span class="score-label">X Wins</span>
+            <strong id="scoreX">0</strong>
+          </div>
+          <div class="score-box">
+            <span class="score-label">Draws</span>
+            <strong id="scoreDraw">0</strong>
+          </div>
+          <div class="score-box">
+            <span class="score-label">O Wins</span>
+            <strong id="scoreO">0</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="board" id="board" role="grid" aria-label="Tic Tac Toe Board">
+        <button class="cell" type="button" data-cell-index="0" aria-label="Cell 1"></button>
+        <button class="cell" type="button" data-cell-index="1" aria-label="Cell 2"></button>
+        <button class="cell" type="button" data-cell-index="2" aria-label="Cell 3"></button>
+        <button class="cell" type="button" data-cell-index="3" aria-label="Cell 4"></button>
+        <button class="cell" type="button" data-cell-index="4" aria-label="Cell 5"></button>
+        <button class="cell" type="button" data-cell-index="5" aria-label="Cell 6"></button>
+        <button class="cell" type="button" data-cell-index="6" aria-label="Cell 7"></button>
+        <button class="cell" type="button" data-cell-index="7" aria-label="Cell 8"></button>
+        <button class="cell" type="button" data-cell-index="8" aria-label="Cell 9"></button>
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
